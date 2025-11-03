@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.1925,
+  "games_won": 385,
+  "games_lost": 1615,
+  "total_wrong": 11184,
+  "total_repeated": 0,
+  "avg_wrong": 5.592,
+  "avg_repeated": 0.0,
+  "final_score": -55535.0
+}
